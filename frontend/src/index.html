@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIFTY-50 Investment Intelligence Platform</title>
+  <!-- Modern premium typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- Top Glassmorphic Navigation -->
+    <header class="app-header">
+      <div class="logo-area">
+        <svg class="logo-icon" viewBox="0 0 24 24" width="28" height="28">
+          <path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6h-6z" fill="var(--color-accent-emerald)"/>
+        </svg>
+        <div class="logo-text">
+          <h1>NIFTY-50 AI-Pulse</h1>
+          <span>INVESTMENT INTELLIGENCE</span>
+        </div>
+      </div>
+      
+      <nav class="nav-tabs">
+        <button class="nav-tab-btn active" id="tab-btn-market" onclick="switchTab('market')">
+          <svg class="tab-icon" viewBox="0 0 24 24" width="18" height="18"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z" fill="currentColor"/></svg>
+          Market Pulse
+        </button>
+        <button class="nav-tab-btn" id="tab-btn-stocks" onclick="switchTab('stocks')">
+          <svg class="tab-icon" viewBox="0 0 24 24" width="18" height="18"><path d="M3.5 18.49l6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L3 15.66l.5 2.83z" fill="currentColor"/></svg>
+          Stock Predictor
+        </button>
+        <button class="nav-tab-btn" id="tab-btn-portfolio" onclick="switchTab('portfolio')">
+          <svg class="tab-icon" viewBox="0 0 24 24" width="18" height="18"><path d="M11 2v20c-5.07-.5-9-4.79-9-10s3.93-9.5 9-10zm2.03 0v8.99H22c-.47-4.74-4.24-8.52-8.97-8.99zm0 11.01V22c4.73-.47 8.5-4.25 8.97-8.99h-8.97z" fill="currentColor"/></svg>
+          Portfolio Constructor
+        </button>
+      </nav>
+      
+      <div class="system-status">
+        <span class="pulse-dot"></span>
+        <span class="status-label">Pipeline Active</span>
+      </div>
+    </header>
+
+    <!-- Main Dashboard Body -->
+    <main class="app-main">
+
+      <!-- ==================== TAB 1: MARKET PULSE ==================== -->
+      <section class="tab-content active" id="tab-market">
+        <div class="grid-layout grid-3x3">
+          
+          <!-- Market Index Hero Card -->
+          <div class="card card-hero col-span-2">
+            <div class="card-header">
+              <h2>NIFTY-50 Index Tracker</h2>
+              <span class="badge badge-emerald">Live Historical Data</span>
+            </div>
+            <div class="index-summary-wrapper">
+              <div class="index-value-block">
+                <span class="index-label">Estimated Index Level</span>
+                <div class="index-row">
+                  <span class="index-value" id="market-price">14,631.10</span>
+                  <span class="index-change positive" id="market-change">+1.45%</span>
+                </div>
+                <p class="index-dates">Dataset Period: Jan 2000 – Apr 2021</p>
+              </div>
+              <div class="mini-metrics-row">
+                <div class="mini-metric">
+                  <span class="m-label">Stocks Tracked</span>
+                  <span class="m-value">10 Major Stocks</span>
+                </div>
+                <div class="mini-metric">
+                  <span class="m-label">Risk-Free Rate</span>
+                  <span class="m-value">6.00% (India)</span>
+                </div>
+                <div class="mini-metric">
+                  <span class="m-label">Days of Data</span>
+                  <span class="m-value">5,200+ Trading Days</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Sector Heatmap -->
+          <div class="card">
+            <div class="card-header">
+              <h2>Sectoral Performance</h2>
+            </div>
+            <div class="sector-performance-list" id="sector-list">
+              <!-- Dynamically populated -->
+              <div class="loading-spinner"></div>
+            </div>
+          </div>
+
+          <!-- Stock Universe List -->
+          <div class="card col-span-2">
+            <div class="card-header">
+              <h2>All Stocks We Track</h2>
+              <p class="subtitle">Current price, risk level, and our AI's 5-day prediction for each stock</p>
+            </div>
+            <div class="table-container">
+              <table class="universe-table">
+                <thead>
+                  <tr>
+                    <th>Ticker</th>
+                    <th>Company Name</th>
+                    <th>Sector</th>
+                    <th class="txt-right">Last Price (₹)</th>
+                    <th class="txt-right">1-Day Change</th>
+                    <th class="txt-right">Yearly Risk</th>
+                    <th class="txt-right">Sharpe Ratio</th>
+                    <th class="txt-center">5-Day Prediction</th>
+                  </tr>
+                </thead>
+                <tbody id="universe-table-body">
+                  <!-- Dynamically populated -->
+                  <tr><td colspan="8"><div class="loading-spinner"></div></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Anomaly Notification Card -->
+          <div class="card card-alerts">
+            <div class="card-header">
+              <h2>Unusual Market Events</h2>
+              <span class="badge badge-rose" id="anomaly-count">0 Detected</span>
+            </div>
+            <p class="subtitle">Big price crashes, volume surges, and sudden volatility spikes</p>
+            <div class="anomaly-feed" id="anomaly-feed-list">
+              <!-- Dynamically populated -->
+              <div class="loading-spinner"></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: STOCK ANALYTICS & PREDICTIONS ==================== -->
+      <section class="tab-content" id="tab-stocks">
+        <div class="stock-selector-bar">
+          <label for="stock-select-dropdown">Choose a Stock:</label>
+          <select id="stock-select-dropdown" onchange="changeActiveStock(this.value)">
+            <!-- Dynamically populated -->
+          </select>
+          <div class="stock-meta-info" id="selected-stock-meta">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+
+        <div class="grid-layout grid-3x3">
+          
+          <!-- Price and Technical Indicators Chart -->
+          <div class="card col-span-2 row-span-2">
+            <div class="card-header">
+              <h2 id="chart-title">RELIANCE Price Chart</h2>
+              <div class="chart-toggles">
+                <button class="btn-toggle active" id="btn-toggle-ma" onclick="toggleChartSeries('ma')">SMA (20,50)</button>
+                <button class="btn-toggle active" id="btn-toggle-bb" onclick="toggleChartSeries('bb')">Bollinger Bands</button>
+              </div>
+            </div>
+            <div class="chart-container-large">
+              <canvas id="priceChart"></canvas>
+            </div>
+          </div>
+
+          <!-- ML Prediction Engine Card -->
+          <div class="card border-highlight">
+            <div class="card-header">
+              <h2>AI Stock Predictor</h2>
+              <span class="badge badge-indigo">5-Day Forecast</span>
+            </div>
+            <div class="prediction-details" id="prediction-panel">
+              <!-- Dynamically populated -->
+              <div class="loading-spinner"></div>
+            </div>
+          </div>
+
+          <!-- Explainable AI Panel -->
+          <div class="card card-xai">
+            <div class="card-header">
+              <h2>Why Did the AI Predict This?</h2>
+              <svg class="xai-icon" viewBox="0 0 24 24" width="20" height="20">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="var(--color-accent-indigo)"/>
+              </svg>
+            </div>
+            <div class="xai-content" id="xai-stock-justification">
+              <!-- Dynamically populated -->
+              <div class="loading-spinner"></div>
+            </div>
+          </div>
+
+          <!-- Technical Indicators Oscillators -->
+          <div class="card col-span-1">
+            <div class="card-header">
+              <h2>RSI – Momentum Indicator</h2>
+            </div>
+            <div class="chart-container-small">
+              <canvas id="rsiChart"></canvas>
+            </div>
+          </div>
+
+          <!-- MACD Oscillator -->
+          <div class="card col-span-1">
+            <div class="card-header">
+              <h2>MACD – Trend Strength</h2>
+            </div>
+            <div class="chart-container-small">
+              <canvas id="macdChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Risk Assessment Table -->
+          <div class="card col-span-1">
+            <div class="card-header">
+              <h2>Stock Risk Metrics</h2>
+            </div>
+            <div class="risk-metrics-table-wrapper" id="risk-panel">
+              <!-- Dynamically populated -->
+              <div class="loading-spinner"></div>
+            </div>
+          </div>
+
+          <!-- Model Feature Importance -->
+          <div class="card col-span-1">
+            <div class="card-header">
+              <h2>What Drives This Prediction</h2>
+            </div>
+            <div class="importance-list-wrapper" id="importance-panel">
+              <!-- Dynamically populated -->
+              <div class="loading-spinner"></div>
+            </div>
+          </div>
+
+          <!-- Model Evaluation Metrics Validation -->
+          <div class="card col-span-2">
+            <div class="card-header">
+              <h2>How Accurate Is Our Model? &nbsp;<small style="font-size:13px;color:var(--color-text-muted);font-weight:400">(Tested on 2018–2021 data, not used in training)</small></h2>
+            </div>
+            <div class="validation-wrapper" id="validation-panel">
+              <!-- Dynamically populated -->
+              <div class="loading-spinner"></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== TAB 3: PORTFOLIO CONSTRUCTOR ==================== -->
+      <section class="tab-content" id="tab-portfolio">
+        
+        <div class="portfolio-profile-selector">
+          <div class="profile-intro">
+            <h2>Smart Portfolio Builder</h2>
+            <p>Finds the best mix of stocks for your risk level, using 21 years of price history and AI return forecasts. Based on Modern Portfolio Theory (Markowitz).</p>
+          </div>
+          <div class="profile-buttons">
+            <button class="profile-btn active" id="prof-btn-Conservative" onclick="changeRiskProfile('Conservative')">
+              <h3>Conservative</h3>
+              <span>Keep risk low, protect money</span>
+            </button>
+            <button class="profile-btn" id="prof-btn-Balanced" onclick="changeRiskProfile('Balanced')">
+              <h3>Balanced</h3>
+              <span>Best returns for the risk taken</span>
+            </button>
+            <button class="profile-btn" id="prof-btn-Aggressive" onclick="changeRiskProfile('Aggressive')">
+              <h3>Aggressive</h3>
+              <span>Highest growth, higher risk</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid-layout grid-3x3">
+          
+          <!-- Allocation Weights Donut Chart -->
+          <div class="card col-span-1 row-span-2">
+            <div class="card-header">
+              <h2>Your Stock Allocation</h2>
+            </div>
+            <div class="chart-container-donut">
+              <canvas id="portfolioDonutChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Portfolio Weights Table -->
+          <div class="card col-span-1 row-span-2">
+            <div class="card-header">
+              <h2>Stocks in This Portfolio</h2>
+            </div>
+            <div class="table-container">
+              <table class="weights-table">
+                <thead>
+                  <tr>
+                    <th>Ticker</th>
+                    <th>Sector</th>
+                    <th class="txt-right">Investment Weight</th>
+                  </tr>
+                </thead>
+                <tbody id="portfolio-weights-tbody">
+                  <!-- Dynamically populated -->
+                  <tr><td colspan="3"><div class="loading-spinner"></div></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Portfolio Metrics Summary -->
+          <div class="card border-highlight col-span-1">
+            <div class="card-header">
+              <h2>Portfolio Key Numbers</h2>
+            </div>
+            <div class="portfolio-stats-grid" id="portfolio-stats-panel">
+              <!-- Dynamically populated -->
+              <div class="loading-spinner"></div>
+            </div>
+          </div>
+
+          <!-- Efficient Frontier Scatter Plot -->
+          <div class="card col-span-2 row-span-2">
+            <div class="card-header">
+              <h2>Risk vs. Return Chart (Efficient Frontier)</h2>
+            </div>
+            <div class="chart-container-frontier">
+              <canvas id="frontierChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Portfolio XAI Explainability Card -->
+          <div class="card card-xai col-span-1 row-span-2">
+            <div class="card-header">
+              <h2>Why These Stocks Were Chosen</h2>
+              <svg class="xai-icon" viewBox="0 0 24 24" width="20" height="20">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="var(--color-accent-indigo)"/>
+              </svg>
+            </div>
+            <div class="xai-content" id="xai-portfolio-justification">
+              <!-- Dynamically populated -->
+              <div class="loading-spinner"></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="app-footer-bar">
+      <p>&copy; 2026 NIFTY-50 AI-Pulse Platform. Developed by Sai Satya and Mohith. Reproducible Prototype for Cult AIML Project.</p>
+    </footer>
+
+  </div>
+
+  <!-- Main script controller -->
+  <script src="app.js"></script>
+</body>
+</html>

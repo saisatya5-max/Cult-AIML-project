@@ -1,0 +1,201 @@
+{
+  "portfolios": {
+    "Conservative": {
+      "profile": "Conservative",
+      "weights": {
+        "RELIANCE": 0.0,
+        "TCS": 0.1129,
+        "INFY": 0.0211,
+        "HDFCBANK": 0.0308,
+        "ICICIBANK": 0.0,
+        "SBIN": 0.0,
+        "ITC": 0.3308,
+        "HINDUNILVR": 0.35,
+        "SUNPHARMA": 0.1543,
+        "LT": 0.0
+      },
+      "metrics": {
+        "expected_return": 0.1065,
+        "volatility": 0.1757,
+        "sharpe_ratio": 0.2644,
+        "sortino_ratio": 0.0813,
+        "max_drawdown": -0.4991,
+        "beta": 0.6454,
+        "var_95_daily": -0.0175
+      },
+      "explanation": "**Allocation Strategy:** The **Conservative Portfolio** is optimized using Markowitz Mean-Variance Optimization to find the **Minimum Variance Portfolio**. It prioritizes extreme capital preservation by minimizing overall volatility (17.57%).\n\n**Sector Exposure:** It achieves this by allocating heavily to low-beta, defensive sectors (such as FMCG and Pharmaceuticals) which show low correlation to market crashes. Growth sectors are heavily capped to prevent exposure to market downturns.\n\n**Key Metrics:** Annualized Expected Return is **10.65%**, Volatility is **17.57%**, and the Sharpe Ratio is **0.26**."
+    },
+    "Balanced": {
+      "profile": "Balanced",
+      "weights": {
+        "RELIANCE": 0.35,
+        "TCS": 0.214,
+        "INFY": 0.0,
+        "HDFCBANK": 0.2585,
+        "ICICIBANK": 0.0,
+        "SBIN": 0.0,
+        "ITC": 0.0,
+        "HINDUNILVR": 0.0,
+        "SUNPHARMA": 0.1775,
+        "LT": 0.0
+      },
+      "metrics": {
+        "expected_return": 0.2165,
+        "volatility": 0.246,
+        "sharpe_ratio": 0.636,
+        "sortino_ratio": 0.4958,
+        "max_drawdown": -0.5729,
+        "beta": 1.0025,
+        "var_95_daily": -0.0237
+      },
+      "explanation": "**Allocation Strategy:** The **Balanced Portfolio** is designed to achieve the **Maximum Sharpe Ratio**. It dynamically balances risk and return, attempting to squeeze the highest possible excess return per unit of portfolio volatility.\n\n**Sector Exposure:** It diversifies weight across growth sectors (Information Technology), cyclical sectors (Banking, Energy), and defensive sectors. This protects the portfolio from sector-specific shocks while maintaining exposure to market run-ups.\n\n**Key Metrics:** Annualized Expected Return is **21.65%**, Volatility is **24.60%**, and the Sharpe Ratio is **0.64**."
+    },
+    "Aggressive": {
+      "profile": "Aggressive",
+      "weights": {
+        "RELIANCE": 0.35,
+        "TCS": 0.1911,
+        "INFY": 0.0,
+        "HDFCBANK": 0.35,
+        "ICICIBANK": 0.0,
+        "SBIN": 0.0,
+        "ITC": 0.0,
+        "HINDUNILVR": 0.0,
+        "SUNPHARMA": 0.1089,
+        "LT": 0.0
+      },
+      "metrics": {
+        "expected_return": 0.2211,
+        "volatility": 0.2553,
+        "sharpe_ratio": 0.6311,
+        "sortino_ratio": 0.5023,
+        "max_drawdown": -0.6084,
+        "beta": 1.0409,
+        "var_95_daily": -0.0242
+      },
+      "explanation": "**Allocation Strategy:** The **Aggressive Portfolio** optimizes expected returns by maximizing portfolio utility under a low risk-aversion penalty. It accepts higher levels of volatility (25.53%) in exchange for seeking maximum capital appreciation.\n\n**Sector Exposure:** It allocates heavily to high-growth, high-momentum stocks and sectors (such as Information Technology and high-beta Banking). Defensive positions are minimized or omitted entirely.\n\n**Key Metrics:** Annualized Expected Return is **22.11%**, Volatility is **25.53%**, and the Sharpe Ratio is **0.63**."
+    }
+  },
+  "efficient_frontier": [
+    {
+      "volatility": 0.1757,
+      "return": 0.1065
+    },
+    {
+      "volatility": 0.176,
+      "return": 0.1105
+    },
+    {
+      "volatility": 0.1767,
+      "return": 0.1145
+    },
+    {
+      "volatility": 0.1775,
+      "return": 0.1185
+    },
+    {
+      "volatility": 0.1785,
+      "return": 0.1225
+    },
+    {
+      "volatility": 0.1796,
+      "return": 0.1265
+    },
+    {
+      "volatility": 0.1808,
+      "return": 0.1306
+    },
+    {
+      "volatility": 0.1821,
+      "return": 0.1346
+    },
+    {
+      "volatility": 0.1836,
+      "return": 0.1386
+    },
+    {
+      "volatility": 0.1852,
+      "return": 0.1426
+    },
+    {
+      "volatility": 0.1869,
+      "return": 0.1466
+    },
+    {
+      "volatility": 0.1887,
+      "return": 0.1506
+    },
+    {
+      "volatility": 0.1907,
+      "return": 0.1547
+    },
+    {
+      "volatility": 0.1927,
+      "return": 0.1587
+    },
+    {
+      "volatility": 0.1948,
+      "return": 0.1627
+    },
+    {
+      "volatility": 0.1971,
+      "return": 0.1667
+    },
+    {
+      "volatility": 0.1994,
+      "return": 0.1707
+    },
+    {
+      "volatility": 0.2018,
+      "return": 0.1747
+    },
+    {
+      "volatility": 0.2045,
+      "return": 0.1788
+    },
+    {
+      "volatility": 0.2075,
+      "return": 0.1828
+    },
+    {
+      "volatility": 0.2109,
+      "return": 0.1868
+    },
+    {
+      "volatility": 0.2147,
+      "return": 0.1908
+    },
+    {
+      "volatility": 0.2188,
+      "return": 0.1948
+    },
+    {
+      "volatility": 0.2232,
+      "return": 0.1988
+    },
+    {
+      "volatility": 0.2279,
+      "return": 0.2028
+    },
+    {
+      "volatility": 0.2329,
+      "return": 0.2069
+    },
+    {
+      "volatility": 0.2382,
+      "return": 0.2109
+    },
+    {
+      "volatility": 0.2437,
+      "return": 0.2149
+    },
+    {
+      "volatility": 0.2504,
+      "return": 0.2189
+    },
+    {
+      "volatility": 0.2625,
+      "return": 0.2229
+    }
+  ]
+}

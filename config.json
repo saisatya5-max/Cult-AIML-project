@@ -1,0 +1,8 @@
+{
+  "dataset_dir": "./dataset",
+  "output_dir": "./frontend/src/data",
+  "models_dir": "./models",
+  "forecast_horizon_days": 5,
+  "train_test_split_date": "2018-01-01",
+  "risk_free_rate": 0.06
+}

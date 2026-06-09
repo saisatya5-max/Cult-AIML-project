@@ -1,0 +1,939 @@
+{
+  "as_of_date": "2021-04-23",
+  "sector_performance": [
+    {
+      "sector": "Banking",
+      "annualized_return": 0.1602,
+      "annualized_volatility": 0.3983
+    },
+    {
+      "sector": "Information Technology",
+      "annualized_return": 0.1317,
+      "annualized_volatility": 0.319
+    },
+    {
+      "sector": "Manufacturing",
+      "annualized_return": 0.0384,
+      "annualized_volatility": 0.3606
+    },
+    {
+      "sector": "Pharmaceuticals",
+      "annualized_return": 0.0803,
+      "annualized_volatility": 0.3064
+    },
+    {
+      "sector": "Energy",
+      "annualized_return": 0.1697,
+      "annualized_volatility": 0.347
+    },
+    {
+      "sector": "Consumer Goods",
+      "annualized_return": 0.0518,
+      "annualized_volatility": 0.2134
+    }
+  ],
+  "anomalies": [
+    {
+      "date": "2021-04-06",
+      "symbol": "RELIANCE",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "18.52%",
+      "description": "Intraday trading range expanded to 18.52%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2021-04-06",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "20.20%",
+      "description": "Intraday trading range expanded to 20.20%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2021-03-30",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "15.72%",
+      "description": "Intraday trading range expanded to 15.72%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2021-03-24",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "11.42%",
+      "description": "Intraday trading range expanded to 11.42%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2021-03-17",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "13.75%",
+      "description": "Intraday trading range expanded to 13.75%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2021-03-11",
+      "symbol": "INFY",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "15.06%",
+      "description": "Intraday trading range expanded to 15.06%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2021-03-08",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "12.90%",
+      "description": "Intraday trading range expanded to 12.90%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2021-02-10",
+      "symbol": "INFY",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "14.57%",
+      "description": "Intraday trading range expanded to 14.57%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2021-01-25",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "18.24%",
+      "description": "Intraday trading range expanded to 18.24%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2021-01-21",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "21.25%",
+      "description": "Intraday trading range expanded to 21.25%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-12-21",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "22.50%",
+      "description": "Intraday trading range expanded to 22.50%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-12-11",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "25.41%",
+      "description": "Intraday trading range expanded to 25.41%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-12-11",
+      "symbol": "HINDUNILVR",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "14.68%",
+      "description": "Intraday trading range expanded to 14.68%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-12-09",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "22.98%",
+      "description": "Intraday trading range expanded to 22.98%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-11-30",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "20.02%",
+      "description": "Intraday trading range expanded to 20.02%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-11-18",
+      "symbol": "TCS",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "22.80%",
+      "description": "Intraday trading range expanded to 22.80%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-11-18",
+      "symbol": "INFY",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "18.87%",
+      "description": "Intraday trading range expanded to 18.87%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-11-18",
+      "symbol": "ITC",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "10.20%",
+      "description": "Intraday trading range expanded to 10.20%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-08-11",
+      "symbol": "TCS",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "17.21%",
+      "description": "Intraday trading range expanded to 17.21%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-08-11",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "31.32%",
+      "description": "Intraday trading range expanded to 31.32%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-07-31",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "24.03%",
+      "description": "Intraday trading range expanded to 24.03%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-07-27",
+      "symbol": "ITC",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "14.36%",
+      "description": "Intraday trading range expanded to 14.36%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-07-27",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "22.34%",
+      "description": "Intraday trading range expanded to 22.34%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-07-01",
+      "symbol": "RELIANCE",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "21.50%",
+      "description": "Intraday trading range expanded to 21.50%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-07-01",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "15.09%",
+      "description": "Intraday trading range expanded to 15.09%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-06-24",
+      "symbol": "ITC",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "11.98%",
+      "description": "Intraday trading range expanded to 11.98%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-06-24",
+      "symbol": "LT",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "15.23%",
+      "description": "Intraday trading range expanded to 15.23%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-06-05",
+      "symbol": "HDFCBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "18.17%",
+      "description": "Intraday trading range expanded to 18.17%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-06-05",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "29.47%",
+      "description": "Intraday trading range expanded to 29.47%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-06-04",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "14.87%",
+      "description": "Intraday trading range expanded to 14.87%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-05-22",
+      "symbol": "TCS",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "18.34%",
+      "description": "Intraday trading range expanded to 18.34%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-05-12",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "16.89%",
+      "description": "Intraday trading range expanded to 16.89%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-05-04",
+      "symbol": "RELIANCE",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "18.31%",
+      "description": "Intraday trading range expanded to 18.31%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-03-17",
+      "symbol": "HDFCBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "37.94%",
+      "description": "Intraday trading range expanded to 37.94%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-03-17",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "26.98%",
+      "description": "Intraday trading range expanded to 26.98%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-03-05",
+      "symbol": "RELIANCE",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.2x",
+      "description": "Traded volume surged to 3.2x its 20-day moving average (14,628,015 shares)."
+    },
+    {
+      "date": "2020-03-05",
+      "symbol": "TCS",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.1x",
+      "description": "Traded volume surged to 3.1x its 20-day moving average (13,415,562 shares)."
+    },
+    {
+      "date": "2020-03-05",
+      "symbol": "ICICIBANK",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.2x",
+      "description": "Traded volume surged to 3.2x its 20-day moving average (5,630,753 shares)."
+    },
+    {
+      "date": "2020-03-04",
+      "symbol": "HDFCBANK",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.1x",
+      "description": "Traded volume surged to 3.1x its 20-day moving average (4,762,310 shares)."
+    },
+    {
+      "date": "2020-03-04",
+      "symbol": "SBIN",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.3x",
+      "description": "Traded volume surged to 3.3x its 20-day moving average (4,837,156 shares)."
+    },
+    {
+      "date": "2020-03-04",
+      "symbol": "ITC",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.1x",
+      "description": "Traded volume surged to 3.1x its 20-day moving average (5,729,450 shares)."
+    },
+    {
+      "date": "2020-03-04",
+      "symbol": "HINDUNILVR",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.4x",
+      "description": "Traded volume surged to 3.4x its 20-day moving average (5,691,691 shares)."
+    },
+    {
+      "date": "2020-03-04",
+      "symbol": "LT",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.6x",
+      "description": "Traded volume surged to 3.6x its 20-day moving average (5,935,356 shares)."
+    },
+    {
+      "date": "2020-03-03",
+      "symbol": "TCS",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.3x",
+      "description": "Traded volume surged to 3.3x its 20-day moving average (11,152,683 shares)."
+    },
+    {
+      "date": "2020-03-03",
+      "symbol": "INFY",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.6x",
+      "description": "Traded volume surged to 3.6x its 20-day moving average (15,237,996 shares)."
+    },
+    {
+      "date": "2020-03-03",
+      "symbol": "HDFCBANK",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.8x",
+      "description": "Traded volume surged to 3.8x its 20-day moving average (4,981,113 shares)."
+    },
+    {
+      "date": "2020-03-03",
+      "symbol": "ICICIBANK",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.4x",
+      "description": "Traded volume surged to 3.4x its 20-day moving average (4,822,201 shares)."
+    },
+    {
+      "date": "2020-03-03",
+      "symbol": "ITC",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.3x",
+      "description": "Traded volume surged to 3.3x its 20-day moving average (5,447,033 shares)."
+    },
+    {
+      "date": "2020-03-03",
+      "symbol": "HINDUNILVR",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.8x",
+      "description": "Traded volume surged to 3.8x its 20-day moving average (5,509,543 shares)."
+    },
+    {
+      "date": "2020-03-02",
+      "symbol": "INFY",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.4x",
+      "description": "Traded volume surged to 3.4x its 20-day moving average (11,864,044 shares)."
+    },
+    {
+      "date": "2020-03-02",
+      "symbol": "ICICIBANK",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.3x",
+      "description": "Traded volume surged to 3.3x its 20-day moving average (4,089,749 shares)."
+    },
+    {
+      "date": "2020-03-02",
+      "symbol": "SBIN",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.8x",
+      "description": "Traded volume surged to 3.8x its 20-day moving average (4,513,572 shares)."
+    },
+    {
+      "date": "2020-03-02",
+      "symbol": "ITC",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.2x",
+      "description": "Traded volume surged to 3.2x its 20-day moving average (4,588,293 shares)."
+    },
+    {
+      "date": "2020-03-02",
+      "symbol": "HINDUNILVR",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.7x",
+      "description": "Traded volume surged to 3.7x its 20-day moving average (4,534,203 shares)."
+    },
+    {
+      "date": "2020-03-02",
+      "symbol": "SUNPHARMA",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "4.1x",
+      "description": "Traded volume surged to 4.1x its 20-day moving average (6,795,166 shares)."
+    },
+    {
+      "date": "2020-03-02",
+      "symbol": "LT",
+      "type": "Volume Surge",
+      "severity": "Medium",
+      "value": "3.6x",
+      "description": "Traded volume surged to 3.6x its 20-day moving average (4,491,606 shares)."
+    },
+    {
+      "date": "2020-02-28",
+      "symbol": "LT",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "41.53%",
+      "description": "Intraday trading range expanded to 41.53%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-27",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "20.00%",
+      "description": "Intraday trading range expanded to 20.00%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-27",
+      "symbol": "LT",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "35.78%",
+      "description": "Intraday trading range expanded to 35.78%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-26",
+      "symbol": "HINDUNILVR",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "17.97%",
+      "description": "Intraday trading range expanded to 17.97%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-24",
+      "symbol": "INFY",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "30.97%",
+      "description": "Intraday trading range expanded to 30.97%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-21",
+      "symbol": "SUNPHARMA",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "17.19%",
+      "description": "Intraday trading range expanded to 17.19%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-20",
+      "symbol": "RELIANCE",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "24.43%",
+      "description": "Intraday trading range expanded to 24.43%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-20",
+      "symbol": "TCS",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "20.11%",
+      "description": "Intraday trading range expanded to 20.11%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-20",
+      "symbol": "INFY",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "23.23%",
+      "description": "Intraday trading range expanded to 23.23%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-20",
+      "symbol": "HDFCBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "22.85%",
+      "description": "Intraday trading range expanded to 22.85%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-20",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "37.17%",
+      "description": "Intraday trading range expanded to 37.17%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-19",
+      "symbol": "HINDUNILVR",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "13.12%",
+      "description": "Intraday trading range expanded to 13.12%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-18",
+      "symbol": "RELIANCE",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "16.66%",
+      "description": "Intraday trading range expanded to 16.66%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-17",
+      "symbol": "INFY",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "20.41%",
+      "description": "Intraday trading range expanded to 20.41%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-17",
+      "symbol": "ICICIBANK",
+      "type": "Extreme Drawdown",
+      "severity": "High",
+      "value": "-10.63%",
+      "description": "Price dropped by -10.63% in a single day, exceeding 3 standard deviations."
+    },
+    {
+      "date": "2020-02-17",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "36.50%",
+      "description": "Intraday trading range expanded to 36.50%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-17",
+      "symbol": "SBIN",
+      "type": "Extreme Drawdown",
+      "severity": "High",
+      "value": "-8.28%",
+      "description": "Price dropped by -8.28% in a single day, exceeding 3 standard deviations."
+    },
+    {
+      "date": "2020-02-17",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "25.84%",
+      "description": "Intraday trading range expanded to 25.84%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-17",
+      "symbol": "HINDUNILVR",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "11.88%",
+      "description": "Intraday trading range expanded to 11.88%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-17",
+      "symbol": "LT",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "20.28%",
+      "description": "Intraday trading range expanded to 20.28%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-02-05",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "18.22%",
+      "description": "Intraday trading range expanded to 18.22%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2020-01-17",
+      "symbol": "ITC",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "9.66%",
+      "description": "Intraday trading range expanded to 9.66%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-12-27",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "18.15%",
+      "description": "Intraday trading range expanded to 18.15%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-12-06",
+      "symbol": "TCS",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "16.26%",
+      "description": "Intraday trading range expanded to 16.26%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-11-26",
+      "symbol": "ITC",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "10.92%",
+      "description": "Intraday trading range expanded to 10.92%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-11-04",
+      "symbol": "ITC",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "9.46%",
+      "description": "Intraday trading range expanded to 9.46%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-10-31",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "26.80%",
+      "description": "Intraday trading range expanded to 26.80%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-10-09",
+      "symbol": "RELIANCE",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "14.53%",
+      "description": "Intraday trading range expanded to 14.53%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-10-09",
+      "symbol": "INFY",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "15.81%",
+      "description": "Intraday trading range expanded to 15.81%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-09-30",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "18.41%",
+      "description": "Intraday trading range expanded to 18.41%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-09-30",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "19.31%",
+      "description": "Intraday trading range expanded to 19.31%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-09-26",
+      "symbol": "INFY",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "15.08%",
+      "description": "Intraday trading range expanded to 15.08%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-09-20",
+      "symbol": "HDFCBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "13.59%",
+      "description": "Intraday trading range expanded to 13.59%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-08-23",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "19.62%",
+      "description": "Intraday trading range expanded to 19.62%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-08-08",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "17.19%",
+      "description": "Intraday trading range expanded to 17.19%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-08-05",
+      "symbol": "HINDUNILVR",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "12.96%",
+      "description": "Intraday trading range expanded to 12.96%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-07-16",
+      "symbol": "INFY",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "15.88%",
+      "description": "Intraday trading range expanded to 15.88%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-07-01",
+      "symbol": "TCS",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "19.15%",
+      "description": "Intraday trading range expanded to 19.15%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-07-01",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "19.87%",
+      "description": "Intraday trading range expanded to 19.87%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-06-21",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "20.66%",
+      "description": "Intraday trading range expanded to 20.66%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-06-21",
+      "symbol": "HINDUNILVR",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "10.81%",
+      "description": "Intraday trading range expanded to 10.81%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-06-17",
+      "symbol": "SBIN",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "16.75%",
+      "description": "Intraday trading range expanded to 16.75%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-06-13",
+      "symbol": "ICICIBANK",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "13.46%",
+      "description": "Intraday trading range expanded to 13.46%, signaling a massive volatility spike."
+    },
+    {
+      "date": "2019-06-05",
+      "symbol": "ITC",
+      "type": "Volatility Spike",
+      "severity": "High",
+      "value": "12.51%",
+      "description": "Intraday trading range expanded to 12.51%, signaling a massive volatility spike."
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries Ltd.",
+      "sector": "Energy",
+      "price": 415.49,
+      "change": 0.0197,
+      "volatility": 0.347,
+      "sharpe": 0.3162,
+      "prediction_direction": 1
+    },
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Ltd.",
+      "sector": "Information Technology",
+      "price": 987.76,
+      "change": -0.0116,
+      "volatility": 0.3075,
+      "sharpe": 0.2397,
+      "prediction_direction": 1
+    },
+    {
+      "symbol": "INFY",
+      "name": "Infosys Ltd.",
+      "sector": "Information Technology",
+      "price": 524.06,
+      "change": 0.0172,
+      "volatility": 0.3305,
+      "sharpe": 0.2109,
+      "prediction_direction": 1
+    },
+    {
+      "symbol": "HDFCBANK",
+      "name": "HDFC Bank Ltd.",
+      "sector": "Banking",
+      "price": 198.82,
+      "change": 0.0142,
+      "volatility": 0.3516,
+      "sharpe": 0.2144,
+      "prediction_direction": 1
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Ltd.",
+      "sector": "Banking",
+      "price": 109.57,
+      "change": 0.0128,
+      "volatility": 0.4041,
+      "sharpe": 0.1853,
+      "prediction_direction": 1
+    },
+    {
+      "symbol": "SBIN",
+      "name": "State Bank of India",
+      "sector": "Banking",
+      "price": 347.42,
+      "change": 0.0445,
+      "volatility": 0.4393,
+      "sharpe": 0.3422,
+      "prediction_direction": 0
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC Ltd.",
+      "sector": "Consumer Goods",
+      "price": 31.84,
+      "change": 0.0,
+      "volatility": 0.2241,
+      "sharpe": 0.1055,
+      "prediction_direction": 1
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "name": "Hindustan Unilever Ltd.",
+      "sector": "Consumer Goods",
+      "price": 71.32,
+      "change": -0.0137,
+      "volatility": 0.2027,
+      "sharpe": -0.1972,
+      "prediction_direction": 0
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharmaceutical Industries Ltd.",
+      "sector": "Pharmaceuticals",
+      "price": 49.88,
+      "change": -0.0131,
+      "volatility": 0.3064,
+      "sharpe": 0.0662,
+      "prediction_direction": 1
+    },
+    {
+      "symbol": "LT",
+      "name": "Larsen & Toubro Ltd.",
+      "sector": "Manufacturing",
+      "price": 36.9,
+      "change": 0.0074,
+      "volatility": 0.3606,
+      "sharpe": -0.06,
+      "prediction_direction": 0
+    }
+  ]
+}
