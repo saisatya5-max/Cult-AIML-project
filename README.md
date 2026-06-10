@@ -18,7 +18,7 @@ When pushed to GitHub, this repository contains the following components:
   - `config.json` at the root of the project to customize paths, forecasting horizon, training dates, and risk-free rates.
   - `package.json` under `frontend/` to manage Node.js dependencies.
 - **Documentation**:
-  - Detailed [Technical_Report.md](docs/Technical_Report.md) under `docs/` covering the project's EDA, Feature Engineering, Methodology, Model Architecture, Portfolio Construction, Risk Assessment, and Explainability.
+  - Detailed Technical_Report covering the project's EDA, Feature Engineering, Methodology, Model Architecture, Portfolio Construction, Risk Assessment, and Explainability is in the drive https://drive.google.com/file/d/1Ai-5OCGHepBOGR77xO6JllW4jMNGOCwm/view?usp=drivesdk
 
 ---
 
